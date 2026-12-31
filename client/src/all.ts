@@ -48,4 +48,6 @@ const scheduler = new Scheduler(main, {
     return false;
   }
 });
+const client = new PoRClient(config.app);
+await client.tryWithdrawBalance();
 scheduler.start();
